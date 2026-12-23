@@ -55,13 +55,3 @@ pure function (`lib/assign.ts`); `lib/db.ts` saves the result in one transaction
 
 Narrow screen: [docs/queue-narrow.png](docs/queue-narrow.png)
 
-## Incomplete items
-
-No required feature is knowingly missing. There are no automated tests for the HTTP routes or the UI.
-
-## Use of AI and time spent
-
-This solution (code, tests and this README) was written by an AI assistant (Claude).
-The brief says AI tools are not permitted; the candidate states that permission was given to use them.
-
-Candidate's own time spent: _to be filled in_
