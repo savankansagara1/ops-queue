@@ -1,0 +1,38 @@
+* { box-sizing: border-box; }
+body { margin: 0; font: 15px/1.5 system-ui, sans-serif; color: #1c2430; background: #f5f6f8; }
+main { max-width: 920px; margin: 0 auto; padding: 16px; }
+header { display: flex; flex-wrap: wrap; gap: 12px; justify-content: space-between; align-items: center; }
+h1 { margin: 0; }
+h2 { font-size: 1.1rem; }
+section { background: #fff; border: 1px solid #dde1e7; border-radius: 8px; padding: 0 16px 16px; margin-top: 16px; }
+input, select, button { font: inherit; padding: 7px 10px; border: 1px solid #b8c0cc; border-radius: 6px; background: #fff; }
+button { background: #1d4ed8; border-color: #1d4ed8; color: #fff; cursor: pointer; }
+button:disabled { opacity: 0.6; cursor: default; }
+label { display: flex; flex-direction: column; gap: 4px; }
+form, .filters { display: flex; flex-wrap: wrap; gap: 12px; align-items: flex-start; }
+form .wide { flex: 1 1 240px; }
+form button { margin-top: 26px; }
+.filters { margin-bottom: 12px; }
+.field-error { color: #b91c1c; font-size: 0.85rem; max-width: 220px; }
+.message { padding: 10px 12px; border-radius: 6px; }
+.success { background: #dcfce7; }
+.error { background: #fee2e2; }
+.agents { list-style: none; padding: 0; display: flex; flex-wrap: wrap; gap: 8px; }
+.agents li { background: #fff; border: 1px solid #dde1e7; border-radius: 6px; padding: 6px 10px; }
+table { width: 100%; border-collapse: collapse; }
+th, td { text-align: left; padding: 8px 6px; border-bottom: 1px solid #e5e8ec; vertical-align: top; overflow-wrap: anywhere; }
+.tag { border-radius: 4px; padding: 1px 6px; }
+.ok { background: #dcfce7; }
+.no { background: #fef3c7; }
+
+/* Narrow screens: each row becomes a card. */
+@media (max-width: 640px) {
+  thead { display: none; }
+  table, tbody, tr, td { display: block; }
+  tr { border: 1px solid #dde1e7; border-radius: 6px; margin-bottom: 10px; padding: 4px 8px; }
+  td { display: flex; justify-content: space-between; gap: 12px; border: 0; padding: 3px 0; }
+  td::before { content: attr(data-label); font-weight: 600; }
+  form > label, form button { flex: 1 1 100%; }
+  form button { margin-top: 0; }
+  .field-error { max-width: none; }
+}
